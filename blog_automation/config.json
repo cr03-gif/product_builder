@@ -1,0 +1,23 @@
+{
+  "keyword_tool": {
+    "cwd": "C:\\Users\\brown\\Desktop\\CLAUDE\\naver_keyword_tool",
+    "command": ["python", "run.py"],
+    "result_glob": "output/*.csv",
+    "keyword_column": "keyword",
+    "max_keywords": 30
+  },
+  "grade_check": {
+    "url": "https://blackkiwi.net/service/keyword-analysis?keyword={keyword}",
+    "min_grade": "B-",
+    "profile_dir": "C:\\Users\\brown\\Desktop\\CLAUDE\\blog_automation\\browser_profile",
+    "headless": false,
+    "delay_sec": 4
+  },
+  "blog_pipeline": {
+    "cwd": "C:\\Users\\brown\\Desktop\\CLAUDE\\blog",
+    "command": ["python", "main.py", "--keyword", "{keyword}"],
+    "output_dir": "C:\\Users\\brown\\Desktop\\CLAUDE\\blog\\output",
+    "timeout_sec": 1800
+  },
+  "state_file": "state.json"
+}
